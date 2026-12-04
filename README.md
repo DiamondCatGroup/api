@@ -3,3 +3,5 @@ this is dct api
 * /general/ - main api
 * /scratchssenger/ - scratchssenger api
 * /geometry-scratch/ - geometry scratch api
+## ScratchSsenger
+Какие-то там пути
