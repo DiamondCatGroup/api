@@ -10,7 +10,7 @@ api.newGetter("get", "/general/", (req, res) => {
         result: {
             name: "genAPI",
             version: "1.0.0",
-            author: "dcg"
+            author: "dct"
         }
     })
 })
