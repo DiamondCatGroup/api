@@ -4,4 +4,8 @@ this is dct api
 * /scratchssenger/ - scratchssenger api
 * /geometry-scratch/ - geometry scratch api
 ## ScratchSsenger
-Какие-то там пути
+(./ = /scratchssenger/)
+get ./ - main
+post ./session - get session
+post ./session/chats - get chats
+get ./users/{user} - get user info
