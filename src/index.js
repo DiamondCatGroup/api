@@ -16,7 +16,7 @@ api.newGetter("get", "/", (req, res) => {
         result: {
             name: "DcgApi",
             version: "1.0.0",
-            author: "dcg"
+            author: "dct"
         }
     })
 })
