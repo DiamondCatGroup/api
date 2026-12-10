@@ -10,7 +10,7 @@ api.newGetter("get", "/geometry-scratch/", (req, res) => {
         result: {
             name: "gsAPI",
             version: "1.0.0",
-            author: "dcg"
+            author: "dct"
         }
     })
 })
