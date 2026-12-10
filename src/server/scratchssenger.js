@@ -11,7 +11,7 @@ api.newGetter("get", "/scratchssenger/", (req, res) => {
         result: {
             name: "ScratchssengerAPI",
             version: "1.0.0",
-            author: "dcg"
+            author: "dct"
         }
     })
 })
